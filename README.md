@@ -5,7 +5,7 @@
 <p align="center"><i>I turn messy data into clear maps for decisions.</i></p>
 
 <p align="center">
-  <a href="PASTE-YOUR-LINKEDIN-LINK">
+  <a href="www.linkedin.com/in/likhitha-ks1405">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&labelColor=444444" />
   </a>
 </p>
@@ -44,11 +44,11 @@ in Data Analytics and building projects that show how I think with data.
 
 | Project | Tools | Key result |
 |---|---|---|
-| Emirates Airlines Dashboard | Power BI | 10 years, 250K+ flights analysed |
+| Emirates Airlines Dashboard | Power BI | 10 years historical data, 250K+ flights analysed |(https://app.powerbi.com/links/BZv-Y9yjIn?ctid=4f78c0e3-d250-4ddf-bb1c-15d3145697cc&pbi_source=linkShare)
 | Theatre Ticket Sales Data Mart | Oracle SQL, APEX | Found a 12.8% year-on-year decline |
 | Store Sales Analysis | Excel | Top 5 states drive 70% of sales |
 
-*Links coming soon.*
+
 
 ---
 
