@@ -5,7 +5,7 @@
 <p align="center"><i>I turn messy data into clear maps for decisions.</i></p>
 
 <p align="center">
-  <a href="www.linkedin.com/in/likhitha-ks1405">
+  <a href="http//:www.linkedin.com/in/likhitha-ks1405">
     <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=flat-square&labelColor=444444" />
   </a>
 </p>
