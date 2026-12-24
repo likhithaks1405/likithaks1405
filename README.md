@@ -1,6 +1,6 @@
 <h1 align="center">Likhitha K S</h1>
 
-<h3 align="center">Data Analyst · SQL · Power BI · Data Quality</h3>
+<h3 align="center">Data Analyst · SQL · Power BI · PySpark</h3>
 
 <p align="center"><i>I turn messy data into clear maps for decisions.</i></p>
 
